@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LEGO Brick Analyzer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <h1>LEGO Brick Analyzer</h1>
+      <p>Upload a LEGO photo and describe what you want to build.</p>
+    </header>
+
+    <main class="app-main">
+      <section class="card">
+        <div class="upload-area" id="uploadArea">
+          <div class="upload-info">
+            <span class="upload-icon">📷</span>
+            <p class="upload-title">Drop an image here or click to browse</p>
+            <p class="upload-subtitle">JPEG / PNG</p>
+          </div>
+          <input type="file" id="fileInput" accept="image/*" />
+        </div>
+
+        <div class="preview-wrapper" id="previewWrapper">
+          <div class="image-preview" id="imagePreview"></div>
+        </div>
+
+        <div class="prompt-wrapper">
+          <label for="promptInput" class="prompt-label">What would you like to build?</label>
+          <input type="text" id="promptInput" class="prompt-input" placeholder="e.g., a castle, a spaceship..." />
+        </div>
+
+        <div class="button-row">
+          <button id="analyzeBtn" class="btn primary">Analyze & Create</button>
+          <button id="resetBtn" class="btn secondary">Reset</button>
+        </div>
+
+        <div class="status-message" id="statusMessage"></div>
+      </section>
+
+      <section class="card results-card" id="resultsCard">
+        <h2>Your LEGO Creation Plan</h2>
+        <pre id="resultsContent" class="results-content"></pre>
+      </section>
+    </main>
+  </div>
+
+  <canvas id="analysisCanvas" style="display:none;"></canvas>
+  <script src="app.js"></script>
+</body>
+</html>
+
+Get Outlook for iOS
